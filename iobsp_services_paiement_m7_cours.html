@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cours — Introduction au crédit à la consommation</title><style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}
+.enc p,.cols p{margin:6px 0}.enc.ok{background:#F1F7F3;border-left-color:var(--ok)}.enc.ok .t{color:var(--ok)}
+.cols{display:grid;gap:14px;margin:16px 0}.cols.c2{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.cols.c4{grid-template-columns:repeat(4,1fr)}.cols.c5,.cols.c6{grid-template-columns:repeat(3,1fr)}
+.cols>div>.enc{margin:0;height:100%}.cols table{margin:0}
+p.src{font-size:12.5px;color:var(--gris-moyen);line-height:1.5}
+td,th{vertical-align:top}
+@media(max-width:760px){.cols.c2,.cols.c3,.cols.c4,.cols.c5,.cols.c6{grid-template-columns:1fr}}
+table.frise{table-layout:fixed;font-size:13px}.enc h3{margin:2px 0 8px;font-family:Georgia,serif;color:var(--prune-fonce);font-size:16px}
+.cols>div>.enc{margin:0}
+td:first-child{white-space:normal}td p,th p{margin:0}ul{padding-left:22px}li{margin:4px 0}</style></head><body>
+<header class="bandeau"><div class="wrap"><div class="chapitre">IOBSP Niveau 2 · Bloc 2<span>/</span>Journée 2 — Services de paiement<span>/</span>Module 7</div><h1>Introduction au crédit à la consommation</h1><p class="sous">Programme officiel — module B.1 · Durée estimée : 1 h · Journée 2 — Services de paiement</p></div></header>
+<main class="wrap">
+
+<div class="enc ok"><span class="t">OBJECTIFS DE LA SÉQUENCE</span><p>1. Définir le crédit à la consommation et citer ses bornes de montant et de durée.</p><p>2. Identifier les opérations exclues du champ.</p><p>3. Distinguer les grandes formes de crédit à la consommation.</p><p>4. Maîtriser le vocabulaire — TAEG, coût total, montant total dû — avant de l'approfondir en J3.</p></div>
+<div class="enc al"><span class="t">POINT DE VIGILANCE</span><h3>Une introduction, et rien de plus</h3><p>Cette séquence dure une heure et n'a qu'un objectif : poser le périmètre et le vocabulaire. L'encadrement détaillé — lois Lagarde, Châtel, MURCEF —, les fichiers FICP, FCC et FIBEN, les caractéristiques financières, la LOA, les garanties, les droits et obligations de l'emprunteur et du conjoint non coemprunteur, l'information précontractuelle et la constitution du dossier sont traités en JOURNÉE 3. La synthèse et les études de cas viennent ensuite en journée 11. N'apprenez pas ici ce que vous apprendrez mieux là-bas : contentez-vous de savoir de quoi l'on parle.</p></div>
+<h2><span class="num">1</span>La définition et ses bornes</h2>
+<p>Le crédit à la consommation est l'opération par laquelle un prêteur consent à un consommateur un crédit sous la forme d'un délai de paiement, d'un prêt, y compris sous forme de découvert, ou de toute autre facilité de paiement similaire. Le régime protecteur figure aux articles L. 312-1 et suivants du code de la consommation.</p>
+<table>
+
+<thead>
+<tr>
+<th><strong>Borne</strong></th>
+<th><strong>Valeur</strong></th>
+<th><strong>Portée</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Montant minimum</strong></td>
+<td>Aucun — dès le premier euro</td>
+<td>Le plancher de 200 € est supprimé depuis le 20 novembre 2026 (et non abaissé) : un mini-crédit de quelques dizaines d'euros entre dans le régime.</td>
+</tr>
+<tr>
+<td><strong>Montant maximum</strong></td>
+<td>100 000 €</td>
+<td>Au-delà, on sort du crédit à la consommation (le plafond était de 75 000 € jusqu'au 19 novembre 2026). Attention : un prêt de 120 000 € destiné à des travaux, sans garantie hypothécaire, reste un crédit à la consommation — l'art. L. 312-4, 3° excepte ces crédits du plafond.</td>
+</tr>
+<tr>
+<td><strong>Durée</strong></td>
+<td>Plus de condition de durée</td>
+<td>Depuis le 20 novembre 2026, les crédits de trois mois ou moins et les crédits gratuits ou à frais négligeables entrent dans le régime : paiement fractionné ou différé, mini-crédits.</td>
+</tr>
+</tbody>
+</table>
+<div class="enc"><span class="t">À RETENIR</span><h3>Les bornes à retenir</h3><p>Dès le premier euro et jusqu'à 100 000 €, sans condition de durée pour les crédits à frais négligeables. Ces bornes délimitent le champ d'application du régime protecteur. Elles sont exigibles, et elles conditionnent tout le reste : information précontractuelle, délai de rétractation, devoir de mise en garde, sanctions. Hors de ces bornes, le droit commun s'applique — et le consommateur est bien moins protégé.</p></div>
+<h2><span class="num">2</span>Les exclusions</h2>
+<p>Certaines opérations, bien qu'elles ressemblent à du crédit à la consommation, sont écartées du régime. Il faut savoir les citer, sans entrer dans le détail :</p>
+<ul>
+<li><p>Les crédits immobiliers et les opérations garanties par une hypothèque ou une autre sûreté comparable sur un immeuble — ils relèvent d'un régime propre, celui de la journée 5.</p></li>
+<li><p>Les crédits destinés à financer une activité professionnelle : le régime protecteur suppose un consommateur, agissant à des fins qui n'entrent pas dans le cadre de son activité.</p></li>
+<li><p>Les crédits d'un montant total supérieur à 100 000 € — sauf les crédits travaux sans garantie hypothécaire et le regroupement de crédits (art. L. 312-4, 3°).</p></li>
+<li><p>La location simple, sans option d'achat.</p></li>
+<li><p>Le regroupement de crédits garanti par une hypothèque ou dont la part immobilière atteint 60 % — il relève du crédit immobilier (art. L. 314-12 et R. 314-18), vu en journées 8 et 10.</p></li>
+</ul>
+<div class="enc al"><span class="t">POINT DE VIGILANCE</span><h3>La qualification commande tout</h3><p>La question « est-ce un crédit à la consommation ? » n'est pas académique. D'elle dépendent l'information précontractuelle due, le délai de rétractation, le formalisme de l'offre, le devoir de mise en garde, les fichiers à consulter — et la catégorie sous laquelle vous devez être immatriculé pour le présenter. Souvenez-vous de la J1 : les seuils de 20 opérations ou 200 000 € ne concernent que le crédit à la consommation complémentaire. En crédit immobilier, il n'y a aucun seuil.</p></div>
+<h2><span class="num">3</span>Les grandes formes</h2>
+<table>
+
+<thead>
+<tr>
+<th><strong>Forme</strong></th>
+<th><strong>Ce qu'elle est</strong></th>
+<th><strong>Approfondi en</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Le prêt personnel</strong></td>
+<td>Somme mise à disposition sans affectation déterminée. L'emprunteur en dispose librement. Montant, taux, durée et échéances fixés à la souscription.</td>
+<td>J3</td>
+</tr>
+<tr>
+<td><strong>Le crédit affecté</strong></td>
+<td>Lié à la vente d'un bien ou à la fourniture d'une prestation déterminée. Le sort du crédit et celui du contrat principal sont interdépendants — c'est sa caractéristique majeure.</td>
+<td>J3</td>
+</tr>
+<tr>
+<td><strong>Le crédit renouvelable</strong></td>
+<td>Réserve d'argent reconstituable au fur et à mesure des remboursements, assortie ou non d'une carte. C'est la forme la plus encadrée, et la plus à risque pour l'emprunteur.</td>
+<td>J3</td>
+</tr>
+<tr>
+<td><strong>La location avec option d'achat (LOA)</strong></td>
+<td>Location assortie d'une promesse unilatérale de vente. Très répandue en automobile. Économiquement un financement ; juridiquement une location.</td>
+<td>J3</td>
+</tr>
+<tr>
+<td><strong>Le découvert</strong></td>
+<td>Autorisation de solde débiteur. Depuis le 20 novembre 2026, il entre dans le régime même lorsqu'il est remboursable en moins d'un mois, avec une évaluation de la solvabilité proportionnée.</td>
+<td>J3</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="num">4</span>Le vocabulaire financier</h2>
+<p>Quatre notions doivent être posées maintenant, car elles reviendront constamment. Elles seront calculées et travaillées en journée 3.</p>
+<table>
+
+<thead>
+<tr>
+<th><strong>Notion</strong></th>
+<th><strong>Définition</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Le TAEG — taux annuel effectif global</td>
+<td>Le coût total du crédit exprimé en pourcentage annuel du montant total du crédit. Il intègre les intérêts, mais aussi les frais de dossier, les frais obligatoires, et l'assurance lorsqu'elle est exigée pour obtenir le crédit. C'est le seul taux qui permette de comparer deux offres — et c'est pour cela qu'il est obligatoire dans toute publicité et toute offre.</td>
+</tr>
+<tr>
+<td>Le coût total du crédit</td>
+<td>Tout ce que l'emprunteur paie en plus du capital emprunté : intérêts, frais, commissions, assurance obligatoire.</td>
+</tr>
+<tr>
+<td>Le montant total dû</td>
+<td>La somme du montant du crédit et de son coût total. C'est le chiffre que le client comprend vraiment.</td>
+</tr>
+<tr>
+<td>Le taux d'usure</td>
+<td>Le seuil au-delà duquel un prêt ne peut être consenti. Publié trimestriellement par la Banque de France, par catégorie de prêt. Un dépassement rend le prêt usuraire et expose à des sanctions.</td>
+</tr>
+</tbody>
+</table>
+<div class="enc"><span class="t">À RETENIR</span><h3>La phrase à retenir sur le TAEG</h3><p>Le TAEG est le seul taux comparable. Un client qui compare deux « taux nominaux » ne compare rien : l'un peut cacher des frais de dossier élevés, l'autre une assurance obligatoire coûteuse. C'est le TAEG qui met tout dans le même sac — et c'est pour cela que la loi l'impose partout, publicité comprise.</p></div>
+<h2><span class="num">5</span>Le parcours du dossier — la carte, pas le territoire</h2>
+<p>Voici l'enchaînement, à connaître dans son principe. Chaque étape sera reprise en détail en journée 3.</p>
+<ul>
+<li><p>La publicité — encadrée : mentions obligatoires, TAEG, exemple représentatif, interdiction de certaines formulations.</p></li>
+<li><p>L'information précontractuelle — la fiche d'information précontractuelle européenne normalisée, remise avant tout engagement, qui permet de comparer.</p></li>
+<li><p>L'évaluation de la solvabilité — consultation du FICP, recueil des informations sur les revenus et les charges, devoir de mise en garde de l'emprunteur non averti.</p></li>
+<li><p>L'offre de contrat de crédit — maintenue quinze jours, formalisme strict.</p></li>
+<li><p>Le droit de rétractation — quatorze jours à compter de l'acceptation, sans motif ni pénalité. C'est la protection emblématique du crédit à la consommation.</p></li>
+<li><p>L'agrément du prêteur et le déblocage des fonds.</p></li>
+</ul>
+<div class="enc al"><span class="t">POINT DE VIGILANCE</span><h3>Ne confondez pas les délais</h3><p>Quatorze jours de rétractation en crédit à la consommation. C'est un délai de RÉTRACTATION : l'emprunteur a accepté, puis se dédit. En crédit immobilier, le mécanisme est inverse — un délai de RÉFLEXION de dix jours pendant lequel l'offre ne peut pas être acceptée. Deux logiques opposées, deux durées différentes, et une confusion permanente. Le crédit immobilier est traité en journée 5.</p></div>
+<h2><span class="num">6</span>Ce que vous saurez faire après la journée 3</h2>
+<p>À l'issue de la journée 3, vous saurez qualifier une opération, choisir la forme de crédit adaptée, consulter les bons fichiers, calculer et vérifier un TAEG, apprécier une capacité de remboursement, construire une information précontractuelle conforme et constituer un dossier complet. Aujourd'hui, il suffit de savoir de quoi l'on parle : le périmètre, les formes, le vocabulaire. C'est le sens du mot « introduction ».</p>
+<h2>L'essentiel de la séquence</h2>
+<ol type="1">
+<li><p>Le crédit à la consommation : dès le premier euro et jusqu'à 100 000 €, sans condition de durée pour les crédits à frais négligeables (régime applicable depuis le 20 novembre 2026).</p></li>
+<li><p>Sont exclus : le crédit immobilier, les crédits professionnels, les crédits de plus de 100 000 € (sauf travaux non garantis et regroupement), la location simple sans option d'achat.</p></li>
+<li><p>Cinq formes : prêt personnel, crédit affecté, crédit renouvelable, LOA, découvert.</p></li>
+<li><p>Le crédit affecté se caractérise par l'interdépendance entre le contrat de crédit et le contrat principal.</p></li>
+<li><p>Le TAEG intègre intérêts, frais et assurance obligatoire : c'est le seul taux comparable.</p></li>
+<li><p>Le délai de rétractation est de 14 jours en crédit à la consommation — à ne pas confondre avec les 10 jours de réflexion du crédit immobilier.</p></li>
+</ol>
+<div class="enc"><span class="t">CE QUI TOMBE À L'EXAMEN</span><p>1. Dès le premier euro, jusqu'à 100 000 €, sans condition de durée pour les crédits à frais négligeables : le champ d'application depuis le 20 novembre 2026.</p><p>2. 14 jours de rétractation en crédit à la consommation.</p><p>3. Le TAEG intègre l'assurance lorsqu'elle est exigée pour obtenir le crédit.</p><p>4. Le crédit affecté : interdépendance du crédit et du contrat principal.</p><p>5. Ne pas confondre rétractation (conso, 14 jours) et réflexion (immobilier, 10 jours).</p></div>
+<div class="enc ok"><span class="t">Et maintenant</span><p>Faites l&#x27;exercice d&#x27;entraînement du module : il porte sur les mêmes notions. Passez ensuite au QCM du module.</p></div>
+</main>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</body></html>
